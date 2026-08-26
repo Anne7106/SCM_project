@@ -1,0 +1,10 @@
+balance = 10000
+amount = 2000
+if amount % 100 != 0:
+    print("Withdrawal amount must be a multiple of 100.")
+elif amount > balance:
+    print("Insufficient balance.")
+else:
+    balance -= amount
+    print("Withdrawal successful.")
+    print("Updated Balance is ", balance)
